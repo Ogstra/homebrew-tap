@@ -2,8 +2,8 @@ cask "proxor" do
   arch arm: "arm64", intel: "x86_64"
 
   version "1.6.17"
-  sha256 arm:   "fdefb1da4069d0b50a265b8ed8d3fdae8ce394b2770ac45086e5f3dff06f4c2d",
-         intel: "7fa6d78f6ff8e495047cfd290f503d3c554edfa870cc0985c264e238844f9ddb"
+  sha256 arm:   "3046d21f31ee725d4247a71d7cce9fe1e41a371d2a5cd132a22c2627d78d05b8",
+         intel: "ff5fcbb73698d6e7efb42a85f8dd67ada028d1aaca818ba2ed34e890229af7e5"
 
   # Apple Silicon needs macOS 15 (Homebrew Qt); Intel needs macOS 12 (official Qt).
   on_arm do
